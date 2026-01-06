@@ -1,0 +1,6 @@
+{
+  "Name": "Invoice_OCR_Bot",
+  "ProjectType": "Process",
+  "Description": "Bot reads PDF invoices → extracts Vendor, Invoice No., Date, Amount → stores results in Excel.",
+  "MainFile": "Main.xaml"
+}
